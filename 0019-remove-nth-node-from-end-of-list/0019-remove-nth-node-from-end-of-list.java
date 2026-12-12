@@ -13,21 +13,20 @@ class Solution {
         ListNode current = head;
         int length = 0;
 
-        while (current != null) {
+        while(current != null){
             length++;
             current = current.next;
         }
         int position = length - n;
-        if (position == 0) {
+        if(position == 0){
             return head.next;
         }
         current = head;
 
-        for (int i = 0; i < position - 1; i++) {
+        for(int i = 0; i < position - 1; i++){
             current = current.next;
         }
         current.next = current.next.next;
-
         return head;
     }
 }
