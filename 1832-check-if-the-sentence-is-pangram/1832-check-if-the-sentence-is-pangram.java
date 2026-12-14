@@ -5,7 +5,10 @@ class Solution {
         for(char ch : sentence.toCharArray()){
             map.put(ch, map.getOrDefault(ch, 0) + 1);
         }
+        if(map.size() == 26){
+            return true;
+        }
 
-        return map.size() == 26;
+        return false;
     }
 }
